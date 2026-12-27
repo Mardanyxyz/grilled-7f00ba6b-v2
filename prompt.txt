@@ -1,0 +1,7 @@
+Placeholder written by the builder: the parent monitor overwrites this
+file with the verbatim monitor prompt before bundling. Build only; the
+parent monitor bundles via the DB transcript route and submits.
+Task: v2 fix entry for slug
+u-zbgdsb-one-line-recipe-for-the-perfect-grilled-7f00ba6b
+("One-Line Recipe for the Perfect Grilled Cheese Sandwich"), one line,
+200 characters or fewer, mechanism change, hold v3 until R2 is judged.
